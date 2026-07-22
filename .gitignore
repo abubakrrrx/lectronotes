@@ -1,0 +1,30 @@
+# Python
+venv/
+venv311/
+__pycache__/
+*.pyc
+.env
+
+# Video files
+*.mp4
+*.mp3
+*.wav
+
+# Zip files
+*.zip
+
+# FFmpeg
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+
+# Frontend
+frontend/node_modules/
+
+# ML Models (large files)
+backend/models/*.h5
+backend/models/*.pkl
+backend/models/*.csv
+
+# Training images
+backend/models/*.png
